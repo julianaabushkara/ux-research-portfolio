@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMusA · Juliana Abu Shakra</title>
+<meta name="description" content="Case study: researching an inherited museum accessibility prototype for blind and low-vision visitors, rebuilding it with sensing and conversational AI, and evaluating two audio interaction modes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="emusa">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">Juliana Abu Shakra</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="assets/docs/CV.pdf" data-cv target="_blank" rel="noopener noreferrer">CV</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <a class="back" href="index.html#work">← All work</a>
+  <header class="case-head">
+    <span class="eyebrow">02 — HCI &amp; comparative research</span>
+    <h1>EMusA: Rethinking accessible museum interaction</h1>
+    <p class="sub">From an inherited white-box prototype to a new audio-first museum stand, refined through stakeholder interviews, two formative testing rounds and a comparative user study.</p>
+    <ul class="case-meta">
+      <li>University of Haifa</li>
+      <li>B.Sc. final project, Information Systems</li>
+      <li>With the museum and blind and low-vision community members</li>
+    </ul>
+    <ul class="awards" aria-label="Project awards and publication">
+      <li><b>University of Haifa — First Place, Technological Final Projects Competition</b><br><span>Certificate of Excellence · Department of Information Systems</span></li>
+      <li><b>ACM IUI 2026 — Peer-reviewed DEMO paper</b><br><a href="https://doi.org/10.1145/3742414.3794780">DOI: 10.1145/3742414.3794780 ↗</a></li>
+    </ul>
+  </header>
+  <div class="lead-img">
+    <figure class="media"><img src="assets/images/emusa/emusa-stand.jpg" alt="The EMusA stand: a dark rotating cylinder holding 3D-printed replicas, with a yellow button on the base"></figure>
+  </div>
+
+  <section class="s" aria-label="Research question">
+    <span class="eyebrow">Research question</span>
+    <div><p class="rq">How can tangible interaction and conversational AI support independent, accessible museum exploration for blind and low-vision visitors?</p>
+      <p class="note">We also investigated how structured audio narratives and conversational AI differ in visitor experience, preferences and trust.</p></div>
+  </section>
+<section aria-label="Research context and motivation" class="s">
+<span class="eyebrow">Context &amp; motivation</span>
+<div>
+<h3>Supporting independent exploration in museums</h3>
+<p>Traditional museum displays rely heavily on sight, written descriptions and objects that visitors cannot directly handle. Blind and low-vision visitors may therefore have limited opportunities to discover and explore artifacts independently or choose how much information they receive.</p>
+<p>Building on an earlier accessibility prototype, our team developed EMusA, a tangible, audio-first museum stand with touchable artifact replicas. We wanted to understand how visitors could discover and control the interaction, and whether different ways of accessing information — structured audio narratives and conversational AI — could support different exploration preferences. This motivated our iterative design, pilot testing and comparative study.</p>
+</div>
+</section>
+  <section class="s" aria-label="My contribution">
+    <span class="eyebrow">My contribution</span>
+    <div><p>I interviewed Loar and Gune, who had developed the earlier prototype, to understand their design choices. I helped conduct formative testing, refined the concept with my team and contributed to the design and development of the new physical stand, sensing and multilingual audio interaction.</p><p>I also conducted participant interviews, analysed research data and co-authored the ACM IUI demonstration paper.</p></div>
+  </section>
+  <section class="s" aria-label="Research approach">
+    <span class="eyebrow">Research approach</span>
+    <div>
+      <p>Our starting point was an existing prototype, not a blank slate. We wanted to understand previous decisions before designing our own solution and testing it with users.</p>
+      <div class="research-rounds emusa-rounds">
+        <div><span class="eyebrow">Phase 1 · Discovery</span><h3>Understand the inherited concept</h3><p>Two stakeholder interviews → understand the white-box prototype and reconsider our initial plans.</p></div>
+        <div><span class="eyebrow">Phase 2 · Formative testing</span><h3>Develop and refine our solution</h3><p>Our new prototype → initial test with 3 people → pilot with 4 blind and low-vision participants → product and study refinements.</p></div>
+        <div><span class="eyebrow">Phase 3 · Comparative study</span><h3>Evaluate the refined system</h3><p>Quantitative questionnaires, semi-structured interviews and behavioural interaction logs → research data analysis.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="s" aria-label="What changed and why">
+    <span class="eyebrow">What changed and why</span>
+    <div>
+      <div class="round-heading"><span class="eyebrow">Phase 1 · Understanding the earlier design</span><h2>What we inherited — and why we reconsidered it</h2><p>Loar, an M.Sc. student, and Gune had developed the earlier white-box prototype. We interviewed both to understand how it worked, why they chose its features and what they had learned.</p></div>
+      <div class="emusa-interviews">
+        <div><h3>The original interaction</h3><p>A button on top activated the stand. Each side had its own button and prerecorded audio about its artifact. Visitors needed to find the stand and locate the correct control.</p></div>
+        <div><h3>Why we changed our plan</h3><p>We initially planned motorized rotation. The earlier developers explained the drawbacks of unexpected movement, including loss of orientation and mechanical difficulties. We chose manual rotation so visitors could control their exploration.</p></div>
+      </div>
+      <figure class="media emusa-wide"><a class="museum-image-link" href="assets/images/emusa/three-prototypes.jpg" target="_blank" rel="noopener" aria-label="Open the three EMusA prototypes"><img src="assets/images/emusa/three-prototypes.jpg" alt="Three EMusA prototypes: final dark stand on the left, cardboard iteration in the middle, earlier white prototype on the right"></a><figcaption>Right to left: Loar and Gune’s white-box prototype, our cardboard redesign, and our refined EMusA stand.</figcaption></figure>
+      <div class="change"><h3>What our team designed</h3><p>We questioned how a blind visitor would even know the stand was there or where to touch it. We also wanted to offer more than fixed recordings.</p>
+        <div class="evidence-ledger" role="table" aria-label="Initial design decisions">
+          <div class="ledger-head" role="row"><span role="columnheader">Design challenge</span><span role="columnheader">Our initial solution</span><span role="columnheader">Why</span></div>
+          <div role="row"><b role="cell">Discovering the stand</b><span role="cell">Proximity-triggered spoken welcome and instructions.</span><span role="cell">Visitors could discover and learn to use the stand without first locating a button visually.</span></div>
+          <div role="row"><b role="cell">Ending a session</b><span role="cell">Automatic goodbye and shutdown when presence was no longer detected.</span><span role="cell">We initially assumed leaving the detection area meant the visitor had finished.</span></div>
+          <div role="row"><b role="cell">Language access</b><span role="cell">Button-based selection of Arabic, Hebrew or English at the start.</span><span role="cell">Visitors could hear content in their preferred language.</span></div>
+          <div role="row"><b role="cell">Exploring information</b><span role="cell">Object-lift detection, one shared button and conversational AI alongside recordings.</span><span role="cell">Visitors could explore replicas and ask their own questions instead of relying only on fixed descriptions.</span></div>
+        </div>
+      </div>
+      <div class="round-heading second-round"><span class="eyebrow">Phase 2 · Prototyping and formative evaluation</span><h2>What changed when we tested our own design</h2><p>We built our cardboard prototype and tested the interaction in two formative rounds, using the findings to refine both the stand and the research procedure.</p></div>
+      <div class="duo emusa-pilot">
+        <figure class="media"><a class="museum-image-link" href="assets/images/emusa/cardboard-testing.jpg" target="_blank" rel="noopener"><img src="assets/images/emusa/cardboard-testing.jpg" alt="Cardboard EMusA prototype with a tactile replica and wired sensor components"></a><figcaption>Our intermediate cardboard prototype used to explore the new interaction.</figcaption></figure>
+        <figure><video class="clip" src="assets/video/emusa-cardboard-test.mp4" poster="assets/video/emusa-cardboard-test.jpg" muted playsinline controls preload="none" aria-label="Short silent recording of cardboard prototype testing"></video><figcaption>Testing interaction with the early prototype.</figcaption></figure>
+      </div>
+      <div class="change"><h3>Early test · 3 people</h3><p>The initial test exposed problems with language selection, lengthy instructions and audio playback. It also challenged our assumption that losing proximity meant the visitor had left.</p>
+        <div class="evidence-ledger" role="table" aria-label="Early testing findings and decisions">
+          <div class="ledger-head" role="row"><span role="columnheader">Feature</span><span role="columnheader">What we observed</span><span role="columnheader">What changed</span></div>
+          <div role="row"><b role="cell">Welcome and language</b><span role="cell">Button-based language selection and numerous spoken instructions were confusing.</span><span role="cell">We identified a need to simplify onboarding.</span></div>
+          <div role="row"><b role="cell">Automatic shutdown</b><span role="cell">Visitors sometimes shifted position or stepped back, so the sensor lost them and triggered an unwanted goodbye.</span><span role="cell">We removed the automatic goodbye and shutdown. Proximity still introduces the stand.</span></div>
+          <div role="row"><b role="cell">Audio preferences</b><span role="cell">Some enjoyed listening to recordings; others wanted to skip to AI or stop listening altogether.</span><span role="cell">We developed two interaction modes rather than forcing one listening experience on everyone.</span></div>
+        </div>
+      </div>
+      <div class="change"><h3>Accessibility pilot · 4 blind and low-vision participants</h3><p>Testing with our intended users highlighted the need for shorter recordings and a clear way to stop playback. A low-vision participant also suggested improving the stand’s colour for visual accessibility.</p>
+        <div class="evidence-ledger" role="table" aria-label="Accessibility pilot findings and decisions">
+          <div class="ledger-head" role="row"><span role="columnheader">Area</span><span role="columnheader">Participant feedback</span><span role="columnheader">Our response</span></div>
+          <div role="row"><b role="cell">Recording length</b><span role="cell">Long explanations could be tiring or contain more information than visitors wanted.</span><span role="cell">Divide the recorded content into three shorter parts, with additional information available on request.</span></div>
+          <div role="row"><b role="cell">Stopping playback</b><span role="cell">Participants requested a way to stop audio when they were no longer interested.</span><span role="cell">Returning the replica to its place stops the audio, giving visitors control through the physical interaction.</span></div>
+          <div role="row"><b role="cell">Visual accessibility</b><span role="cell">A low-vision participant suggested a more accessible stand colour.</span><span role="cell">Identified colour and visibility as an additional design consideration.</span></div>
+        </div>
+      </div>
+      <div class="change"><h3>Reliable sensing in the museum environment</h3><p>Pilot testing also revealed that the initial infrared (IR) sensor was sensitive to ambient light. We revised the sensing mechanism. The final system uses ultrasonic proximity sensing and microswitches for detecting replica lifts and returns.</p></div>
+      <div class="change"><h3>We changed the research method, too</h3><p>Our original quantitative and qualitative assessment was too long: pilot participants became tired while answering. Rather than risk participant fatigue in the main study, we shortened the procedure.</p>
+        <div class="mode"><div><b>Before the pilot</b>Lengthy questionnaires and qualitative assessment.</div><div><b>After the pilot</b>Two short quantitative questionnaires and a five-question semi-structured interview at the end.</div></div>
+        <p class="decision"><b>Why it mattered:</b> The revised procedure was designed to reduce the burden on participants while preserving both quantitative and qualitative evidence.</p>
+      </div>
+      <div class="change"><h3>Designing the final interaction</h3><p>The final stand offered four tactile replicas. Two supported structured narratives and two supported conversational AI. Lifting a replica starts its introductory audio; a shared physical button lets visitors request additional information in the assigned mode.</p>
+        <div class="mode"><div><b>Structured narrative</b>Additional curator-approved audio layers explain the artifact's history, materials and meaning.</div><div><b>Conversational AI</b>Visitors ask questions in their own words; the system responds using museum-approved content.</div></div>
+        <p>Visitors could return an object to stop playback, and a spoken warning handled simultaneous lifts. The system supported Hebrew, Arabic and English.</p>
+        <figure class="media emusa-diagram"><a class="museum-image-link" href="assets/images/emusa/architecture.jpg" target="_blank" rel="noopener"><img src="assets/images/emusa/architecture.jpg" alt="Published EMusA interaction flow contrasting structured narrative and conversational AI after selecting a replica"></a><figcaption>Interaction flow and system architecture from our ACM IUI DEMO paper. Select the diagram to view it at full size.</figcaption></figure>
+
+      </div>
+    </div>
+  </section>
+  <section class="s" aria-label="Research outcome">
+    <span class="eyebrow">Research outcome</span>
+    <div>
+      <span class="eyebrow">Phase 3 · Comparative evaluation</span><h2>From prototype to research-ready system</h2>
+      <p>The stakeholder interviews changed our design direction, the formative tests changed the interaction and sensing, and the accessibility pilot helped us shorten the research procedure. These changes produced a functional stand ready for a comparative evaluation of two audio interaction modes.</p>
+      <p>We conducted a mixed-methods comparative user study of structured narratives and conversational AI, using short quantitative questionnaires, semi-structured interviews and time-stamped interaction logs. My contribution included conducting participant interviews, collecting research data and analysing the findings. The full research manuscript is currently in preparation; the sample size and detailed findings are not disclosed in this portfolio.</p>
+      <h3>Publications &amp; University of Haifa recognition</h3>
+      <ul class="awards">
+        <li><b>ACM IUI 2026 — Peer-reviewed DEMO paper</b><br><a href="https://doi.org/10.1145/3742414.3794780">DEMO: Enhancing Museum Accessibility through an Integrated Conversational AI Agent ↗</a><br><span>Co-author · IUI ’26 Companion, pp. 152–155</span></li>
+        <li><b>Full research paper</b><br><span>Manuscript in preparation — comparative user study.</span></li>
+        <li><b>First Place — Technological Final Projects Competition</b><br><span>University of Haifa</span></li>
+        <li><b>Certificate of Excellence</b><br><span>Department of Information Systems, University of Haifa</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <nav class="next" aria-label="More case studies">
+    <a href="museum.html">← Inclusive Museum</a>
+    <a href="neighbourhood.html">Next: Neighbourhood Support →</a>
+  </nav>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <a href="https://www.linkedin.com/in/juliana-abu-shkara">LinkedIn</a>
+    <a href="https://github.com/julianaabushkara">GitHub</a>
+    <a href="mailto:julabushkara@gmail.com">Email</a>
+    <a href="assets/docs/CV.pdf" data-cv target="_blank" rel="noopener noreferrer">CV</a>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

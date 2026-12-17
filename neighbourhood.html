@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HelpAI: Neighbourhood support for older adults · Juliana Abu Shakra</title>
+<meta name="description" content="Case study: independent exploratory research that turned an AI-first neighbourhood assistance concept for older adults into human-centred coordination.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+.nbh .s p{max-width:70ch}
+.nbh .case-head .sub{max-width:70ch}
+.nbh .research-rounds{grid-template-columns:repeat(3,minmax(0,1fr))}
+.nbh .flowpair{align-items:start;margin:20px 0 12px}
+.nbh .flowpair figure.media img{aspect-ratio:1/1;object-fit:contain;background:#fff;border:1px solid var(--line)}
+.nbh .existing figure.media img{aspect-ratio:auto;max-height:320px;object-fit:contain;background:#fff;border:1px solid var(--line)}
+.nbh .prefs{align-items:start;margin:26px 0}
+.nbh .prefs figure.media img,.nbh .ui-strip figure.media img{aspect-ratio:auto;object-fit:contain;background:#f2f5f1;border:1px solid var(--line)}
+.nbh .ui-strip{align-items:start;margin:20px 0}.nbh .ui-strip figcaption b{display:block;color:var(--ink)}
+.nbh .ui-strip figure.media img{height:clamp(230px,33vw,320px);object-position:top}
+.nbh .finding{border-top:1px solid var(--line);padding:20px 0 4px}.nbh .finding h3{font-size:19px}.nbh .finding p{margin-bottom:12px}.nbh .finding p:last-child{margin-bottom:16px}
+.nbh .finding .decision{margin:12px 0 18px;font-size:15px}
+.nbh .source-details{margin:18px 0 0;font-size:14px;color:var(--muted)}.nbh .source-details summary{cursor:pointer;color:var(--green);font-weight:600;padding:8px 0}.nbh .source-details ul{margin:8px 0 12px}.nbh .source-details li{margin-bottom:7px}
+.nbh a.zoom{cursor:zoom-in}.nbh a.zoom::after{content:"Enlarge";opacity:1;top:8px;bottom:auto;right:8px;pointer-events:none}
+#nbh-viewer{width:min(96vw,1400px);max-width:none;height:90dvh;max-height:none;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:0;overflow:hidden}
+#nbh-viewer[open]{display:flex;flex-direction:column}#nbh-viewer::backdrop{background:#000c}
+#nbh-viewer .viewer-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px;border-bottom:1px solid var(--line)}
+#nbh-viewer .viewer-title{flex:1;min-width:150px;font-weight:600;font-size:14px}#nbh-viewer button{font:inherit;font-size:14px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;min-height:40px;padding:6px 12px;cursor:pointer}
+#nbh-viewer .viewer-body{overflow:auto;flex:1;background:#fff;padding:14px}#nbh-viewer img{max-width:none;height:auto;margin:0 auto;display:block}
+@media(max-width:760px){.nbh .research-rounds{grid-template-columns:1fr}.nbh .ui-strip{grid-template-columns:1fr}.nbh .ui-strip figure.media img{height:auto;max-height:480px}.nbh .ui-strip figure.media{max-width:440px;margin:auto}}
+</style>
+</head>
+<body class="nbh">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">Juliana Abu Shakra</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="assets/docs/CV.pdf" data-cv target="_blank" rel="noopener noreferrer">CV</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <a class="back" href="index.html#work">← All work</a>
+  <header class="case-head">
+    <span class="eyebrow">03 — Independent research</span>
+    <h1>HelpAI: Neighbourhood support for older adults</h1>
+    <p class="sub">I began with an AI-first service for coordinating everyday errands. Research challenged the assumptions behind it and led me to redesign the service around trust, human communication and individual choice.</p>
+    <ul class="case-meta">
+      <li>Independent academic project</li>
+      <li>Ethical Design in Human-AI Teams</li>
+      <li>University of Haifa · 2026</li>
+      <li>Proposed service design</li>
+    </ul>
+  </header>
+
+  <section class="s" aria-label="Research question">
+    <span class="eyebrow">Research question</span>
+    <div><p class="rq">What makes older adults comfortable asking for and accepting help with everyday errands, and how can technology support that without compromising their independence, dignity or safety?</p>
+    <p class="note">Scope: transportation, grocery shopping, medication collection and other everyday errands.</p></div>
+  </section>
+<section aria-label="Research context and motivation" class="s">
+<span class="eyebrow">Context &amp; motivation</span>
+<div>
+<h3>Everyday assistance without loss of autonomy</h3>
+<p>Everyday errands, such as shopping, collecting medication and travelling to appointments, can become difficult with age. I initially explored whether AI could coordinate assistance around the existing routines of family members, neighbours and volunteers, making it easier to ask for help without requiring someone to make an additional trip.</p>
+<p><strong>The ethical challenge:</strong> Making help available is not enough if asking for it creates feelings of dependency, obligation or being a burden. The service must respect older adults' dignity, privacy, safety and control over decisions, while preserving helpers' freedom to participate voluntarily. I therefore investigated whether people would actually want this kind of support before deciding what role AI should play.</p>
+</div>
+</section>
+
+  <section class="s" aria-label="My contribution">
+    <span class="eyebrow">My contribution</span>
+    <div><p>I independently reviewed the literature, defined the research questions, planned and conducted the interview in Arabic, checked the translated transcript against the recording, analysed the findings and redesigned the service. I mapped the original and revised workflows in Miro and developed wireframes for all three stakeholders.</p></div>
+  </section>
+
+  <section class="s" aria-label="Research approach">
+    <span class="eyebrow">Research approach</span>
+    <div>
+      <div class="research-rounds">
+        <div><span class="eyebrow">Phase 1 · Discovery</span><h3>Define the problem</h3><p>Literature review and mapping existing assistance arrangements.</p></div>
+        <div><span class="eyebrow">Phase 2 · Generative research</span><h3>Understand the recipient</h3><p>Semi-structured interview, transcript review and synthesis.</p></div>
+        <div><span class="eyebrow">Phase 3 · Service design</span><h3>Reconsider the concept</h3><p>Revised workflows, ethical safeguards and three interfaces.</p></div>
+      </div>
+      <div class="change"><h3>Why I changed the research priority</h3>
+      <p>I initially planned to interview potential helpers to understand their willingness to assist and how helping could fit into their daily routines. However, a study of the MyNeighbors platform (Vogel et al., 2021) revealed a gap between willingness to help and actual participation. Although community members expressed willingness to assist, only three of 188 posts were requests for help and five were offers of assistance. This suggested that having willing helpers and a platform for exchanging help might not be enough. I therefore prioritised the recipient’s perspective: would older adults actually request and accept assistance, from whom, and under what social, emotional and technological conditions would they feel comfortable doing so?</p>
+      <div class="duo wide existing" style="margin-top:18px;align-items:start">
+        <div><h3>How I conducted the interview</h3><p>I conducted an approximately one-hour semi-structured interview in Arabic with an older adult aged over 70. This method allowed me to explore topics identified in the literature while asking follow-up questions about unexpected insights. I focused on actual experiences with everyday errands, existing support networks, trust and communication preferences before introducing the proposed AI service towards the end, reducing the risk of influencing the participant’s earlier responses.</p><p>When questions about independence caused discomfort, I skipped two follow-ups. I also clarified unfamiliar terms with everyday examples.</p></div>
+        <a class="zoom" href="assets/images/neighbourhood/flow-existing.jpg" target="_blank" rel="noopener"><figure class="media"><img src="assets/images/neighbourhood/flow-existing.jpg" alt="Existing informal assistance model: complete the task independently or contact trusted people until help is available"><figcaption>Existing assistance process, mapped before the interview from informal observations and informed by literature.</figcaption></figure></a>
+      </div>
+      <details class="source-details"><summary>Selected literature informing the research and design</summary><ul><li><a href="https://doi.org/10.24251/HICSS.2021.474">Vogel et al. (2021)</a> — On MyNeighbors, only three of 188 posts requested help and five offered it, despite expressed willingness to assist.</li><li><a href="https://doi.org/10.1145/3603555.3608578">Aal et al. (2023)</a> — emotional barriers to asking for and accepting help.</li><li><a href="https://doi.org/10.1145/3130913">Doryab et al. (2017)</a> — integrating assistance into existing routines.</li><li><a href="https://doi.org/10.1145/3706598.3713578">Huang et al. (2025)</a> — older adults' diverse needs and concerns about conversational AI.</li><li><a href="https://doi.org/10.18420/muc2024-mci-ws03-168">Deisenhofer et al. (2024)</a> — Hilver combines digital matching with access through a human coordinator.</li><li><a href="https://doi.org/10.1108/ITP-09-2017-0311">Yuan et al. (2019)</a> — requesting and providing help differ; time-credit accounting may reinforce feelings of indebtedness.</li></ul></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="s" aria-label="What changed and why">
+    <span class="eyebrow">What changed and why</span>
+    <div>
+      <div class="round-heading"><span class="eyebrow">Initial concept → interview evidence → revised service</span><h2>The problem was not just technological</h2><p>My initial design used conversational AI to receive requests and match volunteers by location, availability and capability. The interview revealed that a technically convenient service could still be unacceptable to its intended users.</p></div>
+      <div class="finding"><h3>1. Familiar technology does not guarantee digital confidence</h3>
+        <p>I initially proposed conversational AI to remove technological barriers, informed by research on voice assistants. Yet the participant regularly used WhatsApp to ask his daughters for help and was uncomfortable with unfamiliar buttons and AI.</p>
+        <p><i>“No, I do not want that, I want someone human to talk to.”</i></p>
+        <p class="decision"><b>What changed:</b> I replaced direct conversations with AI with two ways to request assistance: contact a human coordinator by phone or WhatsApp, or submit a request independently through a familiar WhatsApp-style interface. Inspired also by Hilver (Deisenhofer et al., 2024), I moved AI behind the scenes to support coordination rather than replace human communication.</p>
+      </div>
+      <div class="finding"><h3>2. Trust must come before convenience</h3>
+        <p>Research by Doryab et al. (2017) suggested that matching requests to helpers’ existing routines could make helping more convenient. I assumed this would also make older adults more comfortable asking for help. The participant, however, rejected assistance from unfamiliar people even when they were already going to the same destination.</p>
+        <p class="decision"><b>What changed:</b> Before matching by capability, availability and destination, the service now checks who the older adult is willing to receive assistance from. They can choose trusted contacts only or include registered volunteers. Helpers also control which requests they are willing to receive.</p>
+      </div>
+      <div class="finding"><h3>3. Reciprocity can create pressure</h3>
+        <p>Inspired by mutual-aid platforms, I considered letting older adults contribute knowledge or skills in return for assistance. The participant explained that even small activities could be exhausting. Research on timebanking and community assistance (Yuan et al., 2019; Aal et al., 2023) also identified concerns about indebtedness and dependency.</p>
+        <p class="decision"><b>What changed:</b> I decided not to pursue reciprocal assistance. Receiving help should not create an obligation to return the favour. Helpers remain free to decline without explanation.</p>
+      </div>
+      <div class="finding"><h3>4. No available helper should not mean no assistance</h3>
+        <p>The original workflow closed requests when no suitable volunteer was available. The interview revealed two existing alternatives that I had overlooked:</p>
+        <ul>
+          <li><b>Transportation:</b> When family members were unavailable, the participant preferred paying for a taxi rather than asking a stranger.</li>
+          <li><b>Everyday errands:</b> He described how staff at a local bakery already helped him carry purchases home.</li>
+        </ul>
+        <p class="decision"><b>What changed:</b> I added two fallback paths: the coordinator can check taxi availability for transportation or explore delivery from local shops, supermarkets and pharmacies for errands. The older adult approves the proposed cost and timing before an arrangement is made. The service builds on existing support rather than assuming that every need must be met by a volunteer.</p>
+      </div>
+      <div class="change" style="margin-top:28px">
+        <h3>Designing for risks, not just convenience</h3>
+        <p>The literature and interview helped me identify risks beyond usability. I translated these into design requirements for the revised workflow and stakeholder interfaces.</p>
+        <div class="finding"><h3>AI mistakes and sensitive requests</h3><p>Misinterpreting a medication or transport request could have serious consequences. <b>Design response:</b> The coordinator reviews every request before matching, clarifies missing details and checks medication collection requirements. The form warns users not to enter sensitive identification, prescription or payment details.</p></div>
+        <div class="finding"><h3>Privacy and safety</h3><p>The participant was reluctant to share personal information with unfamiliar people; location-aware matching research also raised privacy concerns. <b>Design response:</b> Optional helper location and schedule sharing, restricted task information and matching only with eligible contacts. Verification and reporting mechanisms would still be needed before deployment.</p></div>
+        <div class="finding"><h3>Social pressure and unanswered requests</h3><p>The literature highlighted shame and dependency, while the participant already worried about burdening others. <b>Design response:</b> Private refusals, no obligation to reciprocate, alternative services and coordinator follow-up when a request remains unresolved.</p></div>
+        <div class="finding"><h3>Financial autonomy and accidental actions</h3><p>The participant’s uncertainty about unfamiliar controls suggested that important decisions must be clear. <b>Design response:</b> Display cost and timing before approval, separate approval and decline controls, and distinguish declining one arrangement from withdrawing the entire request. Payment and reimbursement accountability remain open questions.</p></div>
+        <p class="note">These are proposed safeguards, not evaluated outcomes. Their effectiveness and the feasibility of the coordination model require further research.</p>
+      </div>
+      <div class="change" style="margin-top:32px"><h3>How those decisions changed the workflow</h3>
+        <div class="duo flowpair" aria-label="Original and revised HelpAI workflow diagrams">
+          <a class="zoom" href="assets/images/neighbourhood/flow-initial.jpg" target="_blank" rel="noopener"><figure class="media"><img src="assets/images/neighbourhood/flow-initial.jpg" alt="Initial HelpAI workflow with direct AI communication and general volunteer matching, closing unfulfilled requests"><figcaption><b>Before research:</b> direct AI interaction; general volunteer matching; close requests when help is unavailable.</figcaption></figure></a>
+          <a class="zoom" href="assets/images/neighbourhood/flow-revised.jpg" target="_blank" rel="noopener"><figure class="media"><img src="assets/images/neighbourhood/flow-revised.jpg" alt="Revised workflow with separate older adult, human assistance coordination and HelpAI swimlanes, preference-based matching and alternative services"><figcaption><b>After research:</b> human coordination, preference-based matching and alternatives that require user approval.</figcaption></figure></a>
+        </div>
+        <p class="note">Original Miro diagrams from the research report. Enlarge either image to inspect the details, or <a href="https://miro.com/app/board/uXjVEG-u39U=/?share_link_id=38959020780" target="_blank" rel="noopener">open the full Miro board ↗</a>.</p>
+      </div>
+      <div class="change"><h3>A profile that adapts to each person</h3>
+        <p>One participant's preferences should not become rules for everyone. The proposed profile lets older adults update who may help, preferred shops and pharmacies, and whether taxis may be suggested. Matching uses these preferences for future requests.</p>
+        <div class="duo prefs">
+          <a class="zoom" href="assets/images/neighbourhood/ui-preferences.jpg" target="_blank" rel="noopener"><figure class="media"><img src="assets/images/neighbourhood/ui-preferences.jpg" alt="Proposed personal preferences interface with trusted contacts, optional registered volunteers, preferred places and taxi alternatives"><figcaption>Original preference-setting wireframe.</figcaption></figure></a>
+          <div><h3>Two possible user choices</h3><div class="mode" style="grid-template-columns:1fr"><div><b>Trusted contacts only</b>Match only the people in the user's approved network.</div><div><b>Open to registered volunteers</b>Extend the eligible pool according to the user's permission.</div></div><p class="note">Illustrative settings, not two researched personas. Permission to suggest a paid service is not approval of a specific payment.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="s" aria-label="Research outcome">
+    <span class="eyebrow">Research outcome</span>
+    <div>
+      <h2>From an AI-first concept to a human-centred service</h2>
+      <p>The interview changed the service's communication channels, matching rules, fallback options and the role of AI. I translated these decisions into three stakeholder interfaces.</p>
+      <div class="ui-strip">
+        <a class="zoom" href="assets/images/neighbourhood/ui-older-home.jpg" target="_blank" rel="noopener"><figure class="media"><img src="assets/images/neighbourhood/ui-older-home.jpg" alt="Older adult homepage with requests, preferences and a contact coordinator button"><figcaption><b>Older adult</b>Request help, track progress and approve or decline arrangements.</figcaption></figure></a>
+        <a class="zoom" href="assets/images/neighbourhood/ui-helper.jpg" target="_blank" rel="noopener"><figure class="media"><img src="assets/images/neighbourhood/ui-helper.jpg" alt="Helper interface with availability, task preferences and request boards"><figcaption><b>Helper</b>Choose availability, opt into location sharing and accept suitable requests voluntarily.</figcaption></figure></a>
+        <a class="zoom" href="assets/images/neighbourhood/ui-coordinator.jpg" target="_blank" rel="noopener"><figure class="media"><img src="assets/images/neighbourhood/ui-coordinator.jpg" alt="Human coordinator workspace with request status, review and contact inbox"><figcaption><b>Human coordinator</b>Review requests before matching, clarify details and arrange alternatives with approval.</figcaption></figure></a>
+      </div>
+      <p class="decision"><b>Research impact:</b> A redesigned service concept, not a claim of increased adoption. AI supports coordination; people retain control over assistance, sensitive information and consequential decisions.</p>
+      <p class="note"><b>Limitations and next steps:</b> One exploratory interview with an older adult who had a strong support network. The concept was described verbally, not usability-tested. Next I would research older adults with different support networks, potential helpers and coordinators, then evaluate the wireframes.</p>
+
+    </div>
+  </section>
+
+  <nav class="next" aria-label="More case studies">
+    <a href="emusa.html">← EMusA</a>
+    <a href="index.html#work">All work →</a>
+  </nav>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <a href="https://www.linkedin.com/in/juliana-abu-shkara">LinkedIn</a>
+    <a href="https://github.com/julianaabushkara">GitHub</a>
+    <a href="mailto:julabushkara@gmail.com">Email</a>
+    <a href="assets/docs/CV.pdf" data-cv target="_blank" rel="noopener noreferrer">CV</a>
+  </div>
+</footer>
+<dialog id="nbh-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-head"><span class="viewer-title" id="viewer-title">Research image</span><button type="button" data-action="out" aria-label="Zoom out">−</button><button type="button" data-action="fit">Fit</button><button type="button" data-action="in" aria-label="Zoom in">+</button><button type="button" data-action="close">Close</button></div>
+  <div class="viewer-body" tabindex="0" aria-label="Scrollable enlarged image"><img alt=""></div>
+</dialog>
+<script src="js/main.js"></script>
+<script>
+(() => {
+  const viewer=document.getElementById('nbh-viewer');
+  if (!viewer.showModal) return;
+  const image=viewer.querySelector('img'), area=viewer.querySelector('.viewer-body');
+  let width=0, scale=1, trigger=null;
+  const apply=()=>{image.style.width=width*scale+'px';};
+  const fit=()=>{width=Math.min(image.naturalWidth||900,area.clientWidth-30,(area.clientHeight-30)*(image.naturalWidth||1)/(image.naturalHeight||1)); width=Math.max(1,width);scale=1;apply();};
+  image.addEventListener('load',fit);
+  document.querySelectorAll('.nbh a.zoom').forEach(link=>link.addEventListener('click',e=>{
+    if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey) return;
+    e.preventDefault();trigger=link;image.alt=link.querySelector('img').alt;
+    viewer.querySelector('.viewer-title').textContent=link.querySelector('figcaption')?.textContent||image.alt;
+    viewer.showModal();image.src=link.href;if(image.complete&&image.naturalWidth)fit();
+  }));
+  viewer.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+    switch(b.dataset.action){case 'close':viewer.close();break;case 'fit':fit();break;case 'in':scale=Math.min(8,scale*1.5);apply();break;case 'out':scale=Math.max(.5,scale/1.5);apply();break;}
+  }));
+  viewer.addEventListener('close',()=>{trigger?.focus();});
+})();
+</script>
+</body>
+</html>
