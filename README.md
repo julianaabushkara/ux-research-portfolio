@@ -22,9 +22,6 @@ Independent research exploring how AI-assisted neighbourhood
 services can support older adults while preserving autonomy,
 trust and privacy.
 
-- [Research site](https://julianaabushkara.github.io/ux-research-portfolio/helpai/)
-- [Interactive prototype](https://julianaabushkara.github.io/ux-research-portfolio/helpai/app/)
-
 ## Research Methods
 
 - Literature reviews and stakeholder interviews
